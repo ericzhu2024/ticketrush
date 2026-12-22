@@ -1,0 +1,19 @@
+# Java / Maven
+target/
+
+# IDE / OS
+.idea/
+*.iml
+.DS_Store
+
+# Secrets
+.env
+.env.*
+!.env.example
+*.pem
+
+# Terraform
+.terraform/
+*.tfstate
+*.tfstate.*
+*.tfvars
