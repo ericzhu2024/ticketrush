@@ -1,3 +1,9 @@
 spring:
   application:
     name: ticketrush
+  config:
+    import: "optional:file:.env[.properties]"
+  datasource:
+    url: ${DB_URL:jdbc:postgresql://localhost:5432/ticketrush}
+    username: ${POSTGRES_USER}
+    password: ${POSTGRES_PASSWORD}
